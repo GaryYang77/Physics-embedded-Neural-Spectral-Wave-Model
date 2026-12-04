@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/DOI">Paper</a> &nbsp;·&nbsp;
+  <a href="https://www.science.org/doi/full/10.1126/sciadv.aei3813">Paper</a> &nbsp;·&nbsp;
   <a href="https://doi.org/10.5281/zenodo.19920055">Code archive</a> &nbsp;·&nbsp;
   <a href="#released-checkpoints">Checkpoints</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick Start</a> &nbsp;·&nbsp;
